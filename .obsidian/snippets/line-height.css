@@ -1,0 +1,19 @@
+/* Obsidian 正文行高：同时覆盖阅读模式、源码模式和实时预览。 */
+body {
+  --line-height-normal: 1.75;
+  --line-height-tight: 1.55;
+}
+
+/* 部分主题不会完全读取变量，这里直接兜底正文行高。 */
+.markdown-rendered,
+.markdown-preview-view,
+.markdown-source-view.mod-cm6 .cm-line {
+  line-height: 1.75;
+}
+
+/* 列表项之间略微拉开，避免多条要点贴得太紧。 */
+.markdown-rendered li,
+.markdown-preview-view li,
+.markdown-source-view.mod-cm6 .HyperMD-list-line {
+  margin-block: 0.18em;
+}

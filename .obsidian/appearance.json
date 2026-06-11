@@ -1,0 +1,13 @@
+{
+  "cssTheme": "Things",
+  "monospaceFontFamily": "Fira Code,Consolas",
+  "textFontFamily": "Consolas,Fira Code Retina",
+  "baseFontSize": 12,
+  "baseFontSizeAction": true,
+  "theme": "obsidian",
+  "accentColor": "#2049b1",
+  "enabledCssSnippets": [
+    "line-height"
+  ],
+  "interfaceFontFamily": "Consolas"
+}

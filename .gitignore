@@ -1,0 +1,44 @@
+# 本仓库是 Obsidian vault：正式笔记与 assets 附件默认纳入版本控制。
+
+# 当前任务或自动化生成的临时材料，不作为长期知识库内容追踪。
+temporary/
+
+# 规划运行态只表示当前活动任务，具体计划记录仍可追踪。
+.planning/.active_plan
+
+# Obsidian 本地工作区状态和缓存会频繁变化，且不影响知识库正文。
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/.trash/
+.trash/
+
+# Obsidian 插件 data.json 通常是本机运行配置或状态，避免误提交本地偏好。
+.obsidian/plugins/*/data.json
+
+# 本地 agent / Claude / Codex 客户端材料和运行状态，不作为 vault 正式内容追踪。
+.agents/
+.claude/
+.claudian/
+.codex/
+AGENTS.md
+CLAUDE.md
+
+# 生成 PPT 时留下的构建清单不是正式附件。
+assets/**/artifact-build-manifest.json
+
+# 操作系统、编辑器和临时日志噪音。
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.temp
+*.log
+
+# 避免在 vault 根目录误提交脚本工程依赖或环境密钥。
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
